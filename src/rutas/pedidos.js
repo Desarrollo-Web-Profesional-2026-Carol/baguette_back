@@ -8,7 +8,7 @@ import {
   modificaPedido,
   eliminaPedido
 } from '../servicios/pedidos.js';
-import { verificarToken } from '../middleware/auth.js'; // 👈 IMPORTAR MIDDLEWARE
+import { verificarToken } from '../middleware/auth.js'; 
 
 /**
  * Funcion que define las rutas para pedidos
